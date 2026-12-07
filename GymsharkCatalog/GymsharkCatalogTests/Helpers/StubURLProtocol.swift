@@ -27,9 +27,9 @@ final class StubURLProtocol: URLProtocol {
         }
         
         let statusCode: Int
-        
+
         switch url.path {
-        case "/success":
+        case "/success", "/products", "/invalid-json":
             statusCode = 200
         case "/bad-request":
             statusCode = 400
@@ -64,7 +64,18 @@ final class StubURLProtocol: URLProtocol {
             cacheStoragePolicy: .notAllowed
         )
         
-        client?.urlProtocol(self, didLoad: Data("Success".utf8))
+        let data: Data
+
+        switch url.path {
+        case "/products":
+            data = Data(TestFixtures.productResponseJSON.utf8)
+        case "/invalid-json":
+            data = Data("Invalid JSON".utf8)
+        default:
+            data = Data("Success".utf8)
+        }
+
+        client?.urlProtocol(self, didLoad: data)
         client?.urlProtocolDidFinishLoading(self)
     }
     
