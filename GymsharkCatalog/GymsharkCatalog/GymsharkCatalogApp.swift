@@ -1,3 +1,5 @@
+// xcode: set sdk=iOS
+
 //
 //  GymsharkCatalogApp.swift
 //  GymsharkCatalog
@@ -11,7 +13,11 @@ import SwiftUI
 struct GymsharkCatalogApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ProductListView(
+                viewModel: ProductListViewModel(
+                    service: ProductService()
+                )
+            )
         }
     }
 }

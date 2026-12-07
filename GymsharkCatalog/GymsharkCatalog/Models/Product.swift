@@ -1,0 +1,26 @@
+//
+//  Product.swift.swift
+//  
+//
+//  Created by omar sillah on 07/12/2026.
+//
+
+import Foundation
+
+struct Product: Decodable, Identifiable, Equatable {
+    let id: Int64
+    let title: String
+    let price: Decimal
+    let colour: String
+    let description: String
+    let type: String
+    let featuredMedia: ProductMedia?
+    let media: [ProductMedia]?
+    let inStock: Bool
+    let availableSizes: [ProductSize]
+    let labels: [String]?
+
+    var imageURL: URL? {
+        featuredMedia?.url ?? media?.compactMap(\.url).first
+    }
+}
