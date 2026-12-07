@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		4CA66D8A30C74AE600332EF5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4CA66D7430C74AE500332EF5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CA66D7B30C74AE500332EF5;
+			remoteInfo = GymsharkCatalog;
+		};
+		4CA66D9430C74AE600332EF5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4CA66D7430C74AE500332EF5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CA66D7B30C74AE500332EF5;
+			remoteInfo = GymsharkCatalog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4CA66D7C30C74AE500332EF5 /* GymsharkCatalog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GymsharkCatalog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CA66D8930C74AE600332EF5 /* GymsharkCatalogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GymsharkCatalogTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CA66D9330C74AE600332EF5 /* GymsharkCatalogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GymsharkCatalogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4CA66D7E30C74AE500332EF5 /* GymsharkCatalog */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GymsharkCatalog;
+			sourceTree = "<group>";
+		};
+		4CA66D8C30C74AE600332EF5 /* GymsharkCatalogTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GymsharkCatalogTests;
+			sourceTree = "<group>";
+		};
+		4CA66D9630C74AE600332EF5 /* GymsharkCatalogUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GymsharkCatalogUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4CA66D7930C74AE500332EF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		4CA66D8630C74AE600332EF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		4CA66D9030C74AE600332EF5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4CA66D7330C74AE500332EF5 = {
+			isa = PBXGroup;
+			children = (
+				4CA66D7E30C74AE500332EF5 /* GymsharkCatalog */,
+				4CA66D8C30C74AE600332EF5 /* GymsharkCatalogTests */,
+				4CA66D9630C74AE600332EF5 /* GymsharkCatalogUITests */,
+				4CA66D7D30C74AE500332EF5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4CA66D7D30C74AE500332EF5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4CA66D7C30C74AE500332EF5 /* GymsharkCatalog.app */,
+				4CA66D8930C74AE600332EF5 /* GymsharkCatalogTests.xctest */,
+				4CA66D9330C74AE600332EF5 /* GymsharkCatalogUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4CA66D7B30C74AE500332EF5 /* GymsharkCatalog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CA66D9B30C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalog" */;
+			buildPhases = (
+				4CA66D7830C74AE500332EF5 /* Sources */,
+				4CA66D7930C74AE500332EF5 /* Frameworks */,
+				4CA66D7A30C74AE500332EF5 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				4CA66D7E30C74AE500332EF5 /* GymsharkCatalog */,
+			);
+			name = GymsharkCatalog;
+			productName = GymsharkCatalog;
+			productReference = 4CA66D7C30C74AE500332EF5 /* GymsharkCatalog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4CA66D8830C74AE600332EF5 /* GymsharkCatalogTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CA66D9E30C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalogTests" */;
+			buildPhases = (
+				4CA66D8530C74AE600332EF5 /* Sources */,
+				4CA66D8630C74AE600332EF5 /* Frameworks */,
+				4CA66D8730C74AE600332EF5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CA66D8B30C74AE600332EF5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4CA66D8C30C74AE600332EF5 /* GymsharkCatalogTests */,
+			);
+			name = GymsharkCatalogTests;
+			productName = GymsharkCatalogTests;
+			productReference = 4CA66D8930C74AE600332EF5 /* GymsharkCatalogTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4CA66D9230C74AE600332EF5 /* GymsharkCatalogUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CA66DA130C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalogUITests" */;
+			buildPhases = (
+				4CA66D8F30C74AE600332EF5 /* Sources */,
+				4CA66D9030C74AE600332EF5 /* Frameworks */,
+				4CA66D9130C74AE600332EF5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4CA66D9530C74AE600332EF5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4CA66D9630C74AE600332EF5 /* GymsharkCatalogUITests */,
+			);
+			name = GymsharkCatalogUITests;
+			productName = GymsharkCatalogUITests;
+			productReference = 4CA66D9330C74AE600332EF5 /* GymsharkCatalogUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4CA66D7430C74AE500332EF5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					4CA66D7B30C74AE500332EF5 = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					4CA66D8830C74AE600332EF5 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 4CA66D7B30C74AE500332EF5;
+					};
+					4CA66D9230C74AE600332EF5 = {
+						CreatedOnToolsVersion = 27.1;
+						TestTargetID = 4CA66D7B30C74AE500332EF5;
+					};
+				};
+			};
+			buildConfigurationList = 4CA66D7730C74AE500332EF5 /* Build configuration list for PBXProject "GymsharkCatalog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4CA66D7330C74AE500332EF5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4CA66D7D30C74AE500332EF5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CA66D7B30C74AE500332EF5 /* GymsharkCatalog */,
+				4CA66D8830C74AE600332EF5 /* GymsharkCatalogTests */,
+				4CA66D9230C74AE600332EF5 /* GymsharkCatalogUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4CA66D7A30C74AE500332EF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		4CA66D8730C74AE600332EF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		4CA66D9130C74AE600332EF5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CA66D7830C74AE500332EF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		4CA66D8530C74AE600332EF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		4CA66D8F30C74AE600332EF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4CA66D8B30C74AE600332EF5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CA66D7B30C74AE500332EF5 /* GymsharkCatalog */;
+			targetProxy = 4CA66D8A30C74AE600332EF5 /* PBXContainerItemProxy */;
+		};
+		4CA66D9530C74AE600332EF5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CA66D7B30C74AE500332EF5 /* GymsharkCatalog */;
+			targetProxy = 4CA66D9430C74AE600332EF5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4CA66D9930C74AE600332EF5 /* Debug configuration for PBXProject "GymsharkCatalog" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4CA66D9A30C74AE600332EF5 /* Release configuration for PBXProject "GymsharkCatalog" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4CA66D9C30C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalog" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4CA66D9D30C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalog" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4CA66D9F30C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalogTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalogTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GymsharkCatalog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GymsharkCatalog";
+			};
+			name = Debug;
+		};
+		4CA66DA030C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalogTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalogTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GymsharkCatalog.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GymsharkCatalog";
+			};
+			name = Release;
+		};
+		4CA66DA230C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalogUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalogUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GymsharkCatalog;
+			};
+			name = Debug;
+		};
+		4CA66DA330C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalogUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3ZPB99A3BY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.omar.demo.GymsharkCatalogUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GymsharkCatalog;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CA66D7730C74AE500332EF5 /* Build configuration list for PBXProject "GymsharkCatalog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CA66D9930C74AE600332EF5 /* Debug configuration for PBXProject "GymsharkCatalog" */,
+				4CA66D9A30C74AE600332EF5 /* Release configuration for PBXProject "GymsharkCatalog" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		4CA66D9B30C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CA66D9C30C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalog" */,
+				4CA66D9D30C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalog" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		4CA66D9E30C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalogTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CA66D9F30C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalogTests" */,
+				4CA66DA030C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalogTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		4CA66DA130C74AE600332EF5 /* Build configuration list for PBXNativeTarget "GymsharkCatalogUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CA66DA230C74AE600332EF5 /* Debug configuration for PBXNativeTarget "GymsharkCatalogUITests" */,
+				4CA66DA330C74AE600332EF5 /* Release configuration for PBXNativeTarget "GymsharkCatalogUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4CA66D7430C74AE500332EF5 /* Project object */;
+	validationLevel = 1;
+}
