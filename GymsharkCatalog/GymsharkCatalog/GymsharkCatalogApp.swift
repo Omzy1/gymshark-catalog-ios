@@ -11,6 +11,11 @@ import SwiftUI
 
 @main
 struct GymsharkCatalogApp: App {
+    
+    init() {
+           configureCache()
+       }
+    
     var body: some Scene {
         WindowGroup {
             ProductListView(
@@ -20,4 +25,8 @@ struct GymsharkCatalogApp: App {
             )
         }
     }
+    private func configureCache() {
+            URLCache.shared.memoryCapacity = 20 * 1024 * 1024 // 20MB Memory Cache
+            URLCache.shared.diskCapacity = 100 * 1024 * 1024 // 100 MB Disk Cache
+        }
 }
