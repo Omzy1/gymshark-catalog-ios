@@ -14,8 +14,11 @@ An iOS app built with SwiftUI for the Gymshark technical challenge. It uses the 
 
 <p align="center">
   <img src="Screenshots/catalogue.png" width="240" alt="Product catalogue" />
+ <img src="Screenshots/catalogue2.png" width="240" alt="Product catalogue" />
   <img src="Screenshots/product-detail.png" width="240" alt="Product detail" />
+<img src="Screenshots/product-detail2.png" width="240" alt="Product detail" />
   <img src="Screenshots/description.png" width="240" alt="Product description" />
+ <img src="Screenshots/description2.png" width="240" alt="Product description" />
 </p>
 
 ## Getting started
@@ -71,4 +74,4 @@ The descriptions are grouped using keyword-based rules because the API does not 
 During testing on a physical device, I noticed some initial scrolling lag. Asynchronous thumbnail preparation improved this, but did not eliminate it. With more time, I would use Instruments to identify the remaining bottleneck before making further changes to the image-loading implementation.
 I would also add automated navigation and image-loading tests, review accessibility further and consider image request deduplication and cache expiry. Offline browsing is not supported.
 ## AI usage
-I used ChatGPT during development to explore implementation approaches, assist with code and test generation, troubleshoot issues and review potential improvements. I reviewed, adapted and tested the implementation throughout development, making decisions based on the scope of the challenge and the behaviour of the application. ChatGPT also assisted with this README.
+I used ChatGPT during development to explore implementation approaches, assist with code and edge cases test generation, troubleshoot issues and review potential improvements. I reviewed, adapted and tested the implementation throughout development, making decisions based on the scope of the challenge and the behaviour of the application. ChatGPT also assisted with this README.
