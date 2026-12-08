@@ -14,7 +14,7 @@ final class HTTPClientTests: XCTestCase {
     @MainActor
     func test_data_whenResponseIsSuccessful_returnsData() async throws {
         // Given
-        let session = makeSession()
+        let session = StubURLProtocol.makeSession()
         defer { session.invalidateAndCancel() }
 
         let client = HTTPClient(session: session)
@@ -32,7 +32,7 @@ final class HTTPClientTests: XCTestCase {
     @MainActor
     func test_data_whenStatusCodeIsInvalid_throwsExpectedError() async throws {
         // Given
-        let session = makeSession()
+        let session = StubURLProtocol.makeSession()
         defer { session.invalidateAndCancel() }
 
         let client = HTTPClient(session: session)
@@ -62,12 +62,5 @@ final class HTTPClientTests: XCTestCase {
                 )
             }
         }
-    }
-
-    private func makeSession() -> URLSession {
-        let configuration = URLSessionConfiguration.ephemeral
-        configuration.protocolClasses = [StubURLProtocol.self]
-
-        return URLSession(configuration: configuration)
     }
 }

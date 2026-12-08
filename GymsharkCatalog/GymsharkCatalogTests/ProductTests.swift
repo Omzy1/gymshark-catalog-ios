@@ -61,4 +61,41 @@ final class ProductTests: XCTestCase {
         // Then
         XCTAssertNil(imageURL)
     }
+    
+    @MainActor
+    func test_imageURLs_returnsUniqueValidURLsInOrder() {
+        // Given
+        let product = TestFixtures.makeProduct(
+            featuredMedia: ProductMedia(
+                src: "https://example.com/featured.jpg",
+                alt: nil
+            ),
+            media: [
+                ProductMedia(
+                    src: "https://example.com/featured.jpg",
+                    alt: nil
+                ),
+                ProductMedia(
+                    src: "invalid-url",
+                    alt: nil
+                ),
+                ProductMedia(
+                    src: "https://example.com/gallery.jpg",
+                    alt: nil
+                )
+            ]
+        )
+
+        // When
+        let urls = product.imageURLs
+
+        // Then
+        XCTAssertEqual(
+            urls.map(\.absoluteString),
+            [
+                "https://example.com/featured.jpg",
+                "https://example.com/gallery.jpg"
+            ]
+        )
+    }
 }

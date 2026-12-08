@@ -15,7 +15,7 @@ final class ProductServiceTests: XCTestCase {
     @MainActor
     func test_fetchProducts_whenResponseIsValid_returnsProducts() async throws {
         // Given
-        let session = makeSession()
+        let session = StubURLProtocol.makeSession()
         defer { session.invalidateAndCancel() }
 
         let endpoint = try XCTUnwrap(
@@ -39,7 +39,8 @@ final class ProductServiceTests: XCTestCase {
     @MainActor
     func test_fetchProducts_whenJSONIsInvalid_throwsDecodingError() async throws {
         // Given
-        let session = makeSession()
+        let session = StubURLProtocol.makeSession()
+        defer { session.invalidateAndCancel() }
         defer { session.invalidateAndCancel() }
 
         let endpoint = try XCTUnwrap(
@@ -61,12 +62,5 @@ final class ProductServiceTests: XCTestCase {
                 "Unexpected error: \(error)"
             )
         }
-    }
-
-    private func makeSession() -> URLSession {
-        let configuration = URLSessionConfiguration.ephemeral
-        configuration.protocolClasses = [StubURLProtocol.self]
-
-        return URLSession(configuration: configuration)
     }
 }

@@ -20,7 +20,18 @@ struct Product: Decodable, Identifiable, Equatable {
     let availableSizes: [ProductSize]
     let labels: [String]?
 
+    var imageURLs: [URL] {
+        let featured = [featuredMedia?.url].compactMap { $0 }
+        let gallery = media?.compactMap(\.url) ?? []
+
+        var seen = Set<URL>()
+
+        return (featured + gallery).filter {
+            seen.insert($0).inserted
+        }
+    }
+    
     var imageURL: URL? {
-        featuredMedia?.url ?? media?.compactMap(\.url).first
+        imageURLs.first
     }
 }

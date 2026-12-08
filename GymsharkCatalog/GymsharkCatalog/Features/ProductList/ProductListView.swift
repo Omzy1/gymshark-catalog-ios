@@ -38,7 +38,7 @@ struct ProductListView: View {
                     errorView
                 }
             }
-            .navigationTitle("Products")
+            .navigationTitle("Catalogue")
         }
         .task {
             if case .idle = viewModel.state {
@@ -55,7 +55,12 @@ struct ProductListView: View {
                 spacing: 24
             ) {
                 ForEach(products) { product in
-                    ProductCardView(product: product)
+                    NavigationLink {
+                        ProductDetailView(product: product)
+                    } label: {
+                        ProductCardView(product: product)
+                    }
+                    .buttonStyle(.plain)
                 }
             }
             .padding(.horizontal, 16)

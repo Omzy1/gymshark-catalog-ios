@@ -17,6 +17,13 @@ final class StubURLProtocol: URLProtocol {
         request
     }
     
+    static func makeSession() -> URLSession {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [StubURLProtocol.self]
+
+        return URLSession(configuration: configuration)
+    }
+    
     override func startLoading() {
         guard let url = request.url else {
             client?.urlProtocol(
@@ -51,18 +58,11 @@ final class StubURLProtocol: URLProtocol {
             httpVersion: nil,
             headerFields: nil
         ) else {
-            client?.urlProtocol(
-                self,
-                didFailWithError: URLError(.badServerResponse)
-            )
+            client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
             return
         }
         
-        client?.urlProtocol(
-            self,
-            didReceive: response,
-            cacheStoragePolicy: .notAllowed
-        )
+        client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
         
         let data: Data
 
