@@ -5,12 +5,16 @@
 //  Created by omar sillah on 07/12/2026.
 //
 
-
 import SwiftUI
 
 struct ProductListView: View {
 
     @StateObject private var viewModel: ProductListViewModel
+
+    private let columns = [
+        GridItem(.flexible(), spacing: 12, alignment: .top),
+        GridItem(.flexible(), spacing: 12, alignment: .top)
+    ]
 
     init(viewModel: ProductListViewModel) {
         _viewModel = StateObject(wrappedValue: viewModel)
@@ -25,32 +29,13 @@ struct ProductListView: View {
 
                 case .loaded(let products):
                     if products.isEmpty {
-                        Text("No products available")
-                            .foregroundStyle(.secondary)
+                        emptyView
                     } else {
-                        List(products) { product in
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(product.title)
-                                    .font(.headline)
-
-                                Text(product.colour)
-                                    .foregroundStyle(.secondary)
-                            }
-                        }
+                        productGrid(products)
                     }
 
                 case .failed:
-                    VStack(spacing: 16) {
-                        Text("Unable to load products")
-                            .font(.headline)
-
-                        Button("Try again") {
-                            Task {
-                                await viewModel.loadProducts()
-                            }
-                        }
-                        .buttonStyle(.borderedProminent)
-                    }
+                    errorView
                 }
             }
             .navigationTitle("Products")
@@ -61,4 +46,96 @@ struct ProductListView: View {
             }
         }
     }
+
+    private func productGrid(_ products: [Product]) -> some View {
+        ScrollView {
+            LazyVGrid(
+                columns: columns,
+                alignment: .leading,
+                spacing: 24
+            ) {
+                ForEach(products) { product in
+                    ProductCardView(product: product)
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+        }
+    }
+
+    private var emptyView: some View {
+        VStack(spacing: 12) {
+            Image(systemName: "shippingbox")
+                .font(.largeTitle)
+
+            Text("No products available")
+                .font(.headline)
+
+            Text("Please check back later.")
+                .font(.subheadline)
+        }
+        .foregroundStyle(.secondary)
+        .multilineTextAlignment(.center)
+        .padding()
+    }
+
+    private var errorView: some View {
+        VStack(spacing: 16) {
+            Image(systemName: "exclamationmark.circle")
+                .font(.largeTitle)
+                .foregroundStyle(.secondary)
+
+            Text("Unable to load products")
+                .font(.headline)
+
+            Text("Please check your connection and try again.")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+
+            Button("Try again") {
+                Task {
+                    await viewModel.loadProducts()
+                }
+            }
+            .buttonStyle(.borderedProminent)
+        }
+        .padding()
+    }
 }
+
+
+#if DEBUG
+
+#Preview("Product catalogue") {
+    ProductListView(
+        viewModel: ProductListViewModel(
+            service: PreviewProductService(
+                products: PreviewData.products
+            )
+        )
+    )
+}
+
+#Preview("Empty catalogue") {
+    ProductListView(
+        viewModel: ProductListViewModel(
+            service: PreviewProductService(
+                products: []
+            )
+        )
+    )
+}
+
+#Preview("Catalogue - Dark mode") {
+    ProductListView(
+        viewModel: ProductListViewModel(
+            service: PreviewProductService(
+                products: PreviewData.products
+            )
+        )
+    )
+    .preferredColorScheme(.dark)
+}
+
+#endif
