@@ -75,7 +75,6 @@ struct ProductImageView: View {
             phase = .success(cachedImage)
             return
         }
-
         phase = .loading
 
         do {
@@ -97,7 +96,6 @@ struct ProductImageView: View {
                 forKey: key,
                 cost: cost
             )
-
             phase = .success(image)
         } catch {
             guard !Task.isCancelled else { return }

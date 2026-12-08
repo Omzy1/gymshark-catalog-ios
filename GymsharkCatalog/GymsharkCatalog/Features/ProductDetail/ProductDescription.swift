@@ -5,7 +5,7 @@
 //  Created by omar sillah on 08/12/2026.
 //
 
-import Foundation
+
 import UIKit
 
 struct ProductDescription {
@@ -18,115 +18,100 @@ struct ProductDescription {
         case additionalInformation = "Additional Information"
     }
 
-    private(set) var sections: [Section: [String]] = [:]
+    let sections: [Section: [String]]
 
     @MainActor
     init(html: String) {
-        guard let attributedString = try? NSAttributedString(
+        let attributedString = try? NSAttributedString(
             data: Data(html.utf8),
             options: [
                 .documentType: NSAttributedString.DocumentType.html,
                 .characterEncoding: String.Encoding.utf8.rawValue
             ],
             documentAttributes: nil
-        ) else {
-            self.init(text: "Description unavailable.")
-            return
-        }
+        )
 
-        self.init(text: attributedString.string)
+        self.init(
+            text: attributedString?.string ?? "Description unavailable."
+        )
     }
-    
+
     init(text: String) {
-        let lines = text
-            .components(separatedBy: .newlines)
-            .map {
-                $0.trimmingCharacters(
-                    in: .whitespacesAndNewlines
-                )
-            }
-            .filter { !$0.isEmpty }
+        var grouped: [Section: [String]] = [:]
+        var currentSection: Section = .overview
 
-        var hasSeenBullet = false
+        for line in text.components(separatedBy: .newlines) {
+            let line = line.trimmingCharacters(in: .whitespaces)
 
-        for line in lines {
-            let isBullet = line.hasPrefix("- ")
-                || line.hasPrefix("-\t")
-                || line.hasPrefix("•")
-                || line.hasPrefix("– ")
-                || line.hasPrefix("* ")
+            guard !line.isEmpty else { continue }
 
-            let content = isBullet
-                ? String(line.dropFirst())
-                    .trimmingCharacters(in: .whitespaces)
-                : line
+            let marker = ["- ", "-\t", "•", "– ", "* "]
+                .first { line.hasPrefix($0) }
+
+            let content = String(line.dropFirst(marker?.count ?? 0))
+                .trimmingCharacters(in: .whitespaces)
 
             guard !content.isEmpty else { continue }
 
-            if isBullet {
-                hasSeenBullet = true
-            }
+            let fallback: Section = marker == nil
+                ? currentSection
+                : .features
 
-            let section: Section
+            currentSection = Self.section(
+                for: content,
+                fallback: fallback
+            )
 
-            if content.lowercased().hasPrefix("note:") {
-                section = .additionalInformation
-            } else if !hasSeenBullet {
-                section = .overview
-            } else {
-                section = Self.section(for: content)
-            }
-
-            sections[section, default: []].append(content)
+            grouped[currentSection, default: []].append(content)
         }
+
+        sections = grouped
     }
 
     func items(for section: Section) -> [String] {
         sections[section] ?? []
     }
 
-    private static func section(for text: String) -> Section {
-        let text = text.lowercased()
+    private static func section(for content: String, fallback: Section) -> Section {
+        let text = content.lowercased()
+
+        func containsAny(_ keywords: [String]) -> Bool {
+            keywords.contains { text.contains($0) }
+        }
 
         if text.hasPrefix("sku:")
-            || text.hasPrefix("note")
+            || text.hasPrefix("note:")
             || text.contains("swing tag") {
             return .additionalInformation
         }
 
-        if text.range(
-            of: #"\d+(?:[.,]\d+)?\s*%"#,
-            options: .regularExpression
-        ) != nil
-            || text.contains("machine wash")
-            || text.contains("hand wash")
-            || text.contains("tumble dry")
-            || text.contains("do not iron")
-            || text.contains("do not bleach") {
+        let materials = [
+            "nylon", "polyester", "elastane",
+            "cotton", "spandex", "polyamide", "viscose"
+        ]
+
+        let care = [
+            "machine wash", "hand wash",
+            "tumble dry", "do not iron", "do not bleach"
+        ]
+
+        if (text.contains("%") && containsAny(materials))
+            || containsAny(care) {
             return .materialsAndCare
         }
 
-        let fitKeywords = [
-            "fit",
-            "model",
-            "wears",
-            "sizing",
-            "high-waisted",
-            "high waisted",
-            "mid-waisted",
-            "high rise",
-            "mid rise",
-            "low rise",
-            "full length",
-            "full-length",
-            "7/8 length",
-            "inseam"
-        ]
-
-        if fitKeywords.contains(where: { text.contains($0) }) {
+        if text.hasPrefix("model ")
+            || text.hasPrefix("video model ") {
             return .sizeAndFit
         }
 
-        return .features
+        if fallback != .overview && containsAny([
+            " fit", "waisted", "rise",
+            "length", "inseam", "sizing", "wears a size"
+        ]) {
+            return .sizeAndFit
+        }
+
+        return fallback
     }
 }

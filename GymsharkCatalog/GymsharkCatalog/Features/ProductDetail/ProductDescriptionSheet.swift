@@ -19,26 +19,30 @@ struct ProductDescriptionSheet: View {
         NavigationStack {
             ScrollView {
                 if let description {
-                    VStack(alignment: .leading, spacing: 24) {
-                        ForEach(
-                            ProductDescription.Section.allCases,
-                            id: \.self
-                        ) { section in
-                            let items = description.items(for: section)
-
-                            if !items.isEmpty {
-                                sectionView(
-                                    section,
-                                    items: items
-                                )
+                    if description.sections.isEmpty {
+                        Text("No description available.")
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity)
+                            .padding()
+                    } else {
+                        VStack(alignment: .leading, spacing: 24) {
+                            ForEach(
+                                ProductDescription.Section.allCases,
+                                id: \.self
+                            ) { section in
+                                let items = description.items(for: section)
+                                
+                                if !items.isEmpty {
+                                    sectionView(
+                                        section,
+                                        items: items
+                                    )
+                                }
                             }
                         }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(20)
                     }
-                    .frame(
-                        maxWidth: .infinity,
-                        alignment: .leading
-                    )
-                    .padding(20)
                 } else {
                     ProgressView()
                         .frame(maxWidth: .infinity)
@@ -66,10 +70,7 @@ struct ProductDescriptionSheet: View {
         }
     }
 
-    private func sectionView(
-        _ section: ProductDescription.Section,
-        items: [String]
-    ) -> some View {
+    private func sectionView(_ section: ProductDescription.Section, items: [String]) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(section.rawValue)
                 .font(.headline)

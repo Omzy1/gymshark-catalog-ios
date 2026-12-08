@@ -50,11 +50,7 @@ struct ProductDetailView: View {
         let urls = product.imageURLs
 
         return Group {
-            if urls.isEmpty {
-                ProductImageView(url: nil)
-            } else if urls.count == 1 {
-                ProductImageView(url: urls.first)
-            } else {
+            if urls.count > 1 {
                 TabView {
                     ForEach(urls, id: \.self) { url in
                         ProductImageView(url: url)
@@ -63,6 +59,8 @@ struct ProductDetailView: View {
                 .tabViewStyle(.page(indexDisplayMode: .always))
                 .indexViewStyle(.page(backgroundDisplayMode: .always))
                 .aspectRatio(3.0 / 4.0, contentMode: .fit)
+            } else {
+                ProductImageView(url: urls.first)
             }
         }
     }

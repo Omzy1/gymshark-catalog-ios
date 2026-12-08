@@ -15,20 +15,20 @@ struct ProductCardView: View {
         VStack(alignment: .leading, spacing: 6) {
             ProductImageView(url: product.imageURL)
                 .accessibilityHidden(true)
-            
+
             Text(product.title)
                 .font(.subheadline)
                 .fontWeight(.semibold)
                 .lineLimit(2)
-            
+
             Text(product.colour)
                 .font(.caption)
                 .foregroundStyle(.secondary)
-            
+
             Text(product.price.formatted(.currency(code: "GBP")))
                 .font(.subheadline)
                 .fontWeight(.semibold)
-            
+
             if let labels = product.labels {
                 ForEach(Array(labels.enumerated()), id: \.offset) { entry in
                     ProductLabelView(label: entry.element)
@@ -38,6 +38,7 @@ struct ProductCardView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)
     }
+
 }
 
 #if DEBUG

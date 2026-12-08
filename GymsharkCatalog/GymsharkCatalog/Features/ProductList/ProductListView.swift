@@ -12,8 +12,11 @@ struct ProductListView: View {
     @StateObject private var viewModel: ProductListViewModel
 
     private let columns = [
-        GridItem(.flexible(), spacing: 12, alignment: .top),
-        GridItem(.flexible(), spacing: 12, alignment: .top)
+        GridItem(
+            .adaptive(minimum: 150),
+            spacing: 12,
+            alignment: .top
+        )
     ]
 
     init(viewModel: ProductListViewModel) {
